@@ -83,3 +83,21 @@ ril.subscription.types=NV,RUIM
 
 # Zygote
 persist.device_config.runtime_native.usap_pool_enabled=true
+
+# Audio
+audio.offload.buffer.size.kb=32
+audio.offload.gapless.enabled=true
+audio.sys.noisy.broadcast.delay=600
+audio.sys.offload.pstimeout.secs=3
+bt.max.hfpclient.connections=1
+persist.audio.fluence.speaker=true
+persist.audio.fluence.voicecall=true
+persist.audio.fluence.voicecomm=true
+persist.audio.fluence.voicerec=false
+persist.vendor.bt.a2dp.hal.implementation=true
+persist.vendor.btstack.a2dp_offload_cap=sbc-aptx-aptxtws-aptxhd-aac-ldac
+ro.qc.sdk.audio.fluencetype=none
+ro.qc.sdk.audio.ssr=false
+tunnel.audio.encode=true
+use.voice.path.for.pcm.voip=true
+vendor.mm.enable.qcom_parser=47054591

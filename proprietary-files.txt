@@ -54,9 +54,6 @@ vendor/lib/libacdbrtac.so
 vendor/lib/libadiertac.so
 vendor/lib/libadm.so
 vendor/lib/libaudcal.so
-vendor/lib/libaudioalsa.so
-vendor/lib/libaudioconfigstore.so
-vendor/lib/libaudioparsers.so
 vendor/lib/libdrc.so
 vendor/lib/libqtigef.so
 vendor/lib/libsurround_3mic_proc.so
@@ -65,9 +62,6 @@ vendor/lib64/libacdbloader.so
 vendor/lib64/libacdbrtac.so
 vendor/lib64/libadiertac.so
 vendor/lib64/libaudcal.so
-vendor/lib64/libaudioalsa.so
-vendor/lib64/libaudioconfigstore.so
-vendor/lib64/libaudioparsers.so
 vendor/lib64/libqtigef.so
 
 # Audio ACDB
@@ -87,14 +81,6 @@ vendor/etc/acdbdata/adsp_avs_config.acdb
 vendor/lib/soundfx/libqcbassboost.so|5364c3b30ce12fcf81d49c70e61a6cb0a85aa169
 vendor/lib/soundfx/libqcreverb.so|eb1ed44229b9ad5dacaf0a377123300401f96839
 vendor/lib/soundfx/libqcvirt.so|413dd37a616bb5ee66b0a2a302a5064529c18d00
-
-# Audio-Hardware
-vendor/lib/hw/audio.primary.trinket.so
-vendor/lib/libaudioEngineerTest.so
-vendor/lib/libaudio_log_utils.so
-vendor/lib64/hw/audio.primary.trinket.so
-vendor/lib64/libaudioEngineerTest.so
-vendor/lib64/libaudio_log_utils.so
 
 # Audio Power Amplifier
 vendor/firmware/tfa98xx.cnt
